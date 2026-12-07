@@ -220,7 +220,7 @@ function Footer() {
 
         {/* BOTTOM BAR UNDER THE HAIRLINE */}
         <div className="relative z-10 border-t border-border-base px-6 sm:px-10 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 font-mono text-[13px] text-t2">
-          <span>&copy; 2026 Hanzla Zafar</span>
+          <span>Made with love by Hanzla</span>
 
           <button
             type="button"
